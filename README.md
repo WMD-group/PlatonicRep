@@ -41,9 +41,9 @@ tar -xzf embeddings.tar.gz -C data/
 | MACE-MP-0-medium | E(3)-equiv. GNN | MPtrj | ✅ Supported |
 | MACE-MP-0-small | E(3)-equiv. GNN | MPtrj | ✅ Supported |
 | MACE-OMat | E(3)-equiv. GNN | OMat24 | ✅ Supported |
-| SevenNet-OMat | Graph NN | OMat24 | ✅ Supported |
-| Orb-v3-conservative | Transformer | OMat24 | ✅ Supported |
-| Orb-v3-direct | Transformer | OMat24 | ✅ Supported |
+| SevenNet-OMat | E(3)-equiv. GNN | OMat24 | ✅ Supported |
+| Orb-v3-conservative | GNN | OMat24 | ✅ Supported |
+| Orb-v3-direct | GNN | OMat24 | ✅ Supported |
 | NequIP-OAM-L | E(3)-equiv. GNN | OMat24, Alexandria, MPtrj | ✅ Supported |
 | NequIP-MP-L | E(3)-equiv. GNN | OMat24, Alexandria, MPtrj | ✅ Supported |
 | MACE-MPA-0 | E(3)-equiv. GNN | MPTrj + sAlex | ✅ Supported |
