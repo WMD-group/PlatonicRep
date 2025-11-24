@@ -32,6 +32,23 @@ Zenodo (DOI: 10.XXXX/zenodo.XXXXXXX)
 wget https://zenodo.org/record/XXXXXXX/files/embeddings.tar.gz
 tar -xzf embeddings.tar.gz -C data/
 
+# Packages needed
+:abacus: Already convergence-tested Models
+
+| Model | Architecture | Training Data | Status |
+|-------|-------------|---------------|--------|
+| MACE-MP-0-large | E(3)-equiv. GNN | MPtrj | ✅ Supported |
+| MACE-MP-0-medium | E(3)-equiv. GNN | MPtrj | ✅ Supported |
+| MACE-MP-0-small | E(3)-equiv. GNN | MPtrj | ✅ Supported |
+| MACE-OMat | E(3)-equiv. GNN | OMat24 | ✅ Supported |
+| SevenNet-OMat | Graph NN | OMat24 | ✅ Supported |
+| Orb-v3-conservative | Transformer | OMat24 | ✅ Supported |
+| Orb-v3-direct | Transformer | OMat24 | ✅ Supported |
+| NequIP-OAM-L | E(3)-equiv. GNN | OMat24, Alexandria, MPtrj | ✅ Supported |
+| NequIP-MP-L | E(3)-equiv. GNN | OMat24, Alexandria, MPtrj | ✅ Supported |
+| MACE-MPA-0 | E(3)-equiv. GNN | MPTrj + sAlex | ✅ Supported |
+
+
 
  <p align="center"> Made with :heart: by the <a href="https://wmd-group.github.io">Walsh Materials Design Group</a> </p>
 :world_map: Roadmap
