@@ -52,7 +52,7 @@ tar -xzf embeddings.tar.gz -C data/
 
  <p align="center"> Made with :heart: by the <a href="https://wmd-group.github.io">Walsh Materials Design Group</a> </p>
 :world_map: Roadmap
-[ ] v1.0 (Current): Core framework + paper reproduction
+v1.0 (Current): Core framework + paper reproduction
 Contributions toward these goals are welcome!
 
 Last Updated: January 2025
