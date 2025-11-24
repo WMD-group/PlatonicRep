@@ -1,5 +1,5 @@
 # PlatonicRep
-<p align="center"> <img src="images/Platonic_3modelAfterT.jpg" alt="Platonic Representation" width="80"/> </p>
+<p align="center"> <img src="imags/Platonic_3modelAfterT.jpg" alt="Platonic Representation" width="80"/> </p>
 Platonic Representation of Foundation Machine Learning Interatomic Potentials
 
 :microscope: **Overview**
