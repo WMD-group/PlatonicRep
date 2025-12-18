@@ -28,9 +28,7 @@ Foundation machine learning interatomic potentials (MLIPs) are trained on overla
 
 :bar_chart: Reproducing Paper Results
 # Download Pre-extracted Embeddings
-Zenodo (DOI: 10.XXXX/zenodo.XXXXXXX)
-wget https://zenodo.org/record/XXXXXXX/files/embeddings.tar.gz
-tar -xzf embeddings.tar.gz -C data/
+Zenodo (DOI: 10.5281/zenodo.17721681)
 
 # Packages needed
 :abacus: Already convergence-tested Models
